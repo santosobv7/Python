@@ -1,0 +1,6 @@
+n1 = int(input("Digiteb sua nota: "))
+n2 = int(input("Digiteb sua nota: "))
+n3 = int(input("Digiteb sua nota: "))
+
+media = (n1 + n2 + n3) / 3
+print("Sua media é", media)
